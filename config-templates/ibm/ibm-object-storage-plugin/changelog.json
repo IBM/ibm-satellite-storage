@@ -10,7 +10,7 @@
                 "ubi": "",
                 "new-features": [],
                 "fixes": [
-                     "UEnforce the secret’s allowed_ns validation check when ibm.io/validate-bucket is no"
+                     "Enforce the secret’s allowed_ns validation check when ibm.io/validate-bucket is no"
                 ]
             },
             "previous-revision": {
