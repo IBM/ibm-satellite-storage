@@ -4,11 +4,13 @@
             "status": "supported",
             "latest-revision": {
                 "revision": "45",
-                "release-date": "03 December 2026",
+                "release-date": "10 December 2026",
                 "cves": "CVE-2026-8680, CVE-2026-9581, CVE-2026-8674, CVE-2026-89092",
                 "golang": "1.27.4",
                 "ubi": "",
-                "new-features": [],
+                "new-features": [
+                    "Support for RHCOS10 worker nodes"
+                ],
                 "fixes": [
                      "Enforce the secret’s allowed_ns validation check when ibm.io/validate-bucket is no"
                 ]
