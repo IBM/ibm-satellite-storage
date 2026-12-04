@@ -4,7 +4,7 @@
             "status": "supported",
             "latest-revision": {
                 "revision": "7",
-                "release-date": "7 December 2026",
+                "release-date": "10 December 2026",
                 "cves": "CVE-2026-95818, CVE-2026-89092, CVE-2026-8674, CVE-2026-86805",
                 "golang": "1.26.11",
                 "ubi": "",
@@ -29,7 +29,7 @@
             "status": "supported",
             "latest-revision": {
                 "revision": "12",
-                "release-date": "7 December 2026",
+                "release-date": "10 December 2026",
                 "cves": "CVE-2026-95818, CVE-2026-89092, CVE-2026-8674, CVE-2026-86805",
                 "golang": "1.26.11",
                 "ubi": "",
