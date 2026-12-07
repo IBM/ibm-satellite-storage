@@ -3,6 +3,20 @@
         "4.22": {
             "status": "supported",
             "latest-revision": {
+                "revision": "2",
+                "release-date": "10 December 2026",
+                "cves": "",
+                "golang": "1.26.11",
+                "ubi": "",
+                "new-features": [
+                    "high-capacity Resource Profile",
+                    "hostNetwork",
+                    "pgBulk"
+                ],
+                "fixes": [
+                ]
+            },
+            "previous-revision": {
                 "revision": "1",
                 "release-date": "03 November 2026",
                 "cves": "",
