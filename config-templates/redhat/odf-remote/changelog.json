@@ -4,9 +4,9 @@
             "status": "supported",
             "latest-revision": {
                 "revision": "1",
-                "release-date": "03 November 2026",
+                "release-date": "10 December 2026",
                 "cves": "",
-                "golang": "1.26.7",
+                "golang": "1.26.11",
                 "ubi": "",
                 "new-features": [
                     "ODF 4.22 initial release"
