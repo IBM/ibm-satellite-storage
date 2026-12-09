@@ -13,12 +13,6 @@
                 ],
                 "fixes": []
             }
-        },
-        "2.0.3": {
-            "status": "unsupported"
-        },
-        "1.4.2": {
-            "status": "unsupported"
         }
     }
 ]

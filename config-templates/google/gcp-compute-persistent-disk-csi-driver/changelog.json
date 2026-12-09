@@ -1,29 +1,7 @@
 [
     {
         "1.8.0": {
-            "status": "deprecated",
-            "latest-revision": {
-                "revision": "2",
-                "release-date": "23 January 2023",
-                "cves": "",
-                "golang": "",
-                "ubi": "",
-                "new-features": [],
-                "fixes": [
-                    "Removed PodSecurityPolicy as Kubernetes v1.25+ does not support PodSecurityPolicy"
-                ]
-            },
-            "previous-revision": {
-                "revision": "1",
-                "release-date": "07 November 2022",
-                "cves": "",
-                "golang": "",
-                "ubi": "",
-                "new-features": [
-                    "Initial release"
-                ],
-                "fixes": []
-            }
+            "status": "unsupported"
         }
     }
 ]

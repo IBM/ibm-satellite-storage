@@ -28,7 +28,7 @@
     },
     {
         "24.02": {
-            "status": "supported",
+            "status": "deprecated",
             "latest-revision": {
                 "revision": "5",
                 "release-date": "16 June 2026",

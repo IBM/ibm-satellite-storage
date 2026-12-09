@@ -2,7 +2,7 @@
   "name": "24.02",
   "revision": "5",
   "enabled": "true",
-  "status": "supported",
+  "status": "deprecated",
   "description": "Netapp Trident version 24.02.",
   "tags": [
     {

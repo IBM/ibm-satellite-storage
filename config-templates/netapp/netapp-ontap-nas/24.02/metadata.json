@@ -2,7 +2,7 @@
   "name": "24.02",
   "revision": "12",
   "enabled": "true",
-  "status": "supported",
+  "status": "deprecated",
   "description": "Netapp Ontap-NAS Driver.",
   "tags": [
     {

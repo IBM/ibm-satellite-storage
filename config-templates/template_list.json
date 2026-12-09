@@ -36,14 +36,14 @@
     "displayname": "GCP Compute Persistent Disk CSI Driver",
     "Description": "GCP Compute Persistent Disk CSI Driver.",
     "default-version": "1.8.0",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "google"
   },
   {
     "name": "netapp-trident",
     "displayname": "NetApp Trident Operator",
     "Description": "NetApp Trident Operator.",
-    "default-version": "24.02",
+    "default-version": "25.06",
     "enabled": "true",
     "provider": "netapp"
   },
@@ -51,7 +51,7 @@
     "name": "netapp-ontap-nas",
     "displayname": "NetApp Ontap-NAS Driver",
     "Description": "NetApp Ontap-NAS Driver.",
-    "default-version": "24.02",
+    "default-version": "25.06",
     "enabled": "true",
     "provider": "netapp"
   },
@@ -59,7 +59,7 @@
     "name": "netapp-ontap-san",
     "displayname": "NetApp Ontap-SAN Driver",
     "Description": "NetApp Ontap-SAN Driver.",
-    "default-version": "24.02",
+    "default-version": "25.06",
     "enabled": "true",
     "provider": "netapp"
   },
@@ -100,7 +100,7 @@
     "displayname": "[Deprecated] Local Storage Operator - Block",
     "Description": "[Deprecated] Local Storage Operator - Block.",
     "default-version": "4.13",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "redhat"
   },
   {
@@ -108,15 +108,15 @@
     "displayname": "[Deprecated] Local Storage Operator - File",
     "Description": "[Deprecated] Local Storage Operator - File.",
     "default-version": "4.13",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "redhat"
   },
   {
     "name": "ibm-system-storage-block-csi-driver",
     "displayname": "IBM System Storage Block CSI driver",
     "Description": "IBM System Storage Block CSI driver for IBM Spectrum Virtualize, IBM FlashSystem and IBM DS8000 Family.",
-    "default-version": "1.11.1",
-    "enabled": "true",
+    "default-version": "1.11.2",
+    "enabled": "false",
     "provider": "ibm"
   },
   {
@@ -124,7 +124,7 @@
     "displayname": "[Beta] IBM VPC Block CSI driver",
     "Description": "[Beta] IBM VPC Block CSI driver, Provides block storage on VPC.",
     "default-version": "5.1",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "ibm"
   },
   {
@@ -132,7 +132,7 @@
     "displayname": "VMware CSI Driver",
     "Description": "VMware CSI Driver, deployed by VDO operator.",
     "default-version": "2.7.0",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "vmware"
   },
   {
@@ -140,7 +140,7 @@
     "displayname": "[Beta] IBM Spectrum Fusion CSI Driver",
     "Description": "[Beta] IBM Spectrum Fusion CSI Driver.",
     "default-version": "2.4.0",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "ibm"
   },
   {
@@ -148,7 +148,7 @@
     "displayname": "[Beta] Ridge CSI Driver",
     "Description": "[Beta] Ridge CSI Driver.",
     "default-version": "1.0.0",
-    "enabled": "true",
+    "enabled": "false",
     "provider": "ridge"
   },
   {
