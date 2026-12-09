@@ -149,15 +149,5 @@
         "4.16": {
             "status": "unsupported"
         }
-    },
-    {
-        "4.15": {
-            "status": "unsupported"
-        }
-    },
-    {
-        "4.14": {
-            "status": "unsupported"
-        }
     }
 ]
